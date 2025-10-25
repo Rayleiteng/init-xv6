@@ -1,8 +1,8 @@
 # 强制所有文本文件使用 LF（Unix 风格）
 * text eol=lf
 
-/root/tes/init-xv6/xv6-public/tests/1.out  text eol=crlf
-/root/tes/init-xv6/xv6-public/tests/2.out  text eol=crlf
+xv6-public/tests/1.out  text eol=crlf
+xv6-public/tests/2.out  text eol=crlf
 
 # 对于二进制文件不做处理
 *.png binary
