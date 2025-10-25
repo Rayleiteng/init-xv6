@@ -1,0 +1,8 @@
+# 强制所有文本文件使用 LF（Unix 风格）
+* text eol=lf
+
+# 对于二进制文件不做处理
+*.png binary
+*.jpg binary
+*.exe binary
+*.o binary
